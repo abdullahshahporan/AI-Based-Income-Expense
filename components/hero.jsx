@@ -42,7 +42,7 @@ const HeroSection = () => {
               Get Started
             </Button>
           </Link>
-          <Link href="/">
+          <Link href="https://www.youtube.com/shorts/XS1vaoGu5Ks">
             <Button size="lg" variant="outline" className="px-8">
               Watch Demo
             </Button>
